@@ -1,7 +1,7 @@
 | FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 |-----------|--------|--------|--------|--------|
-| USER INTRACTION | BUTTONS | KEY PAD | MOBILE APLLICATIONS |
-| MOBILITY | geard dc motor! [image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/b0d33600-f954-4507-9c31-b29b2ad749fc) |servo motors| STEPPER MOTOR![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/eff37cd1-5443-4f04-9dcb-a2eea8ab972f)
- |
+| USER INTRACTION | BUTTONS ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/04d363a4-d084-4683-ba35-bd09ca58f010)| KEY PAD ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/b2ece0fd-d027-44f8-887b-cc6da94a7554)| MOBILE APLLICATIONS ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/d6d0e97e-9328-406a-b3f5-8a3f923e1d7a)| BLUTOOTH REMOTE ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/4b26e91c-d462-4788-98ad-f590fb22b9e5)|
+| MOBILITY | GEARED DC MOTOR ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/b0d33600-f954-4507-9c31-b29b2ad749fc)|SERVO MOTOR![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/03420c1f-b551-43d0-99b3-12f386d466a9)| STEPPER MOTOR![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/eff37cd1-5443-4f04-9dcb-a2eea8ab972f) |
+| OBSTICLE AVIODENCE SENSOR |ULTRASONIC SENSOR ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/46dfe102-051f-4870-b085-f640ee31df85)|INFRARAID SENSOR ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/244aeaa1-c212-4898-8f73-b83b91e9213c) | LIDAR SENSOR ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/9edf91eb-8ab3-4be9-920a-e5edd0d3e538) | IR ARRAY SENSOR ![image](https://github.com/C-Div-2023-24-Odd/Repo-06/assets/146020882/a045eb06-c5a0-4e0b-a766-8b8941963c9b)
 
 
